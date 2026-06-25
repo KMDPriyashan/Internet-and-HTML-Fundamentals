@@ -13,11 +13,12 @@
 
     <header class="p-3 bg-primary mb-5">
         <div class="container">
-            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> <a
-                    href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none"> <svg
-                        class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                    <svg class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
                         <use xlink:href="#bootstrap"></use>
-                    </svg> </a>
+                    </svg>
+                </a>
                 <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
                     <li><a href="#" class="nav-link px-2 text-white">Home</a></li>
                     <li><a href="#" class="nav-link px-2 text-white">Internet Basics</a></li>
@@ -25,25 +26,170 @@
                     <li><a href="#" class="nav-link px-2 text-white">Examples</a></li>
                     <li><a href="#" class="nav-link px-2 text-white">About</a></li>
                 </ul>
-                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-5 w-25" role="search"> <input type="search"
-                        class="form-control form-control-dark bg-white" placeholder="Search tags..." aria-label="Search">
+                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-5 w-25" role="search">
+                    <input type="search" class="form-control form-control-dark bg-white" placeholder="Search tags..."
+                        aria-label="Search">
                 </form>
-                <div class="text-end"> <button type="button" class="btn btn-outline-light me-2">Login</button> <button
-                        type="button" class="btn bg-black text-white">Sign-up</button> </div>
+                <div class="text-end">
+                    <button type="button" class="btn btn-outline-light me-2">Login</button>
+                    <button type="button" class="btn bg-black text-white">Sign-up</button>
+                </div>
             </div>
         </div>
     </header>
 
-    <div class="row mt-5">
-        <div class="col-6">
-            <h1 class="m-lg-3 mt-5 fw-bold mt-4">Understanding the Internet & Mastering HTML</h1>
-            <h3 class="m-lg-3 mt-5 text-primary">Your Complete Guide to Web Fundamentals</h3>
-            <p class="m-lg-3 mt-5">Welcome to this comprehensive assignment covering everything from how the Internet works to practical HTML coding. 
-           Learn about the Client-Server model, DNS, and explore over 75 HTML tags with real-world examples. 
-           Built with Semantic HTML, this page demonstrates modern web development practices.</p>
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-lg-6">
+                <h1 class="mt-5 fw-bold">Understanding the Internet & Mastering HTML</h1>
+                <h3 class="mt-3 text-primary">Your Complete Guide to Web Fundamentals</h3>
+                <p class="mt-4">Welcome to this comprehensive assignment covering everything from how the Internet works
+                    to practical HTML coding. Learn about the Client-Server model, DNS, HTTP/HTTPS protocols, and
+                    explore over 75 HTML tags with real-world examples. Built with Semantic HTML, this page demonstrates
+                    modern web development practices including responsive design, accessibility, and clean code
+                    structure. Whether you're a beginner taking your first steps into web development or looking to
+                    refresh your knowledge.</p>
+                <div class="mt-4">
+                    <button type="button" class="btn btn-primary me-2">Explore Topics</button>
+                    <button type="button" class="btn btn-outline-primary">View Tags</button>
+                </div>
+            </div>
+            <div class="col-lg-6 d-lg-block">
+                <div>
+                    <img class="mx-auto w-100" src="images/hero.jpg" alt="hero" style="width: 400px; height: 500px;">
+                </div>
+            </div>
+        </div>
+    </div>
 
-            <button type="button" class="btn btn-primary m-lg-3">Explore Topics</button>
-            <button type="button" class="btn btn-primary bg-light text-primary">View Tags</button>
+    <div class="row">
+        <div class="col-12">
+            <h1 class="text-center text-primary fw-bold mt-3">What is the Internet ?</h1>
+            <p class="text-center m-5">The Internet is a global network of interconnected computers that communicate
+                with each other using standardized protocols. It connects millions of private, public, academic,
+                business, and government networks across the world. In simple terms, the Internet is a network of
+                networks that allows devices worldwide to share information and communicate with each other.</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12 p-5">
+            <h1 class="text-center fw-bold">How the Internet Works ?</h1>
+            <p class="text-center mt-4">The Internet operates based on a few key concepts</p>
+
+            <div class="row justify-content-center mt-5">
+                <!-- Card 1: Client-Server Model -->
+                <div class="col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem; height: 100%;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">1. Client-Server Model</h5>
+                            <p class="card-text">
+                                <strong>Client:</strong> A device (like your computer or smartphone) that requests
+                                services or resources.<br><br>
+                                <strong>Server:</strong> A powerful computer that provides services or resources to
+                                clients.<br><br>
+                                <strong>How it works:</strong> The client sends a request to the server, and the server
+                                processes it and sends back the required response (e.g., a web page).
+                            </p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: HTTP -->
+                <div class="col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem; height: 100%;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">2. HTTP (HyperText Transfer Protocol)</h5>
+                            <p class="card-text">
+                                HTTP is the <strong>protocol</strong> used for transferring web pages and other
+                                resources on the Internet.<br><br>
+                                When you type a website address in your browser, your browser sends an <strong>HTTP
+                                    request</strong> to the server, and the server responds with an <strong>HTTP
+                                    response</strong> containing the webpage.
+                            </p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: DNS -->
+                <div class="col-lg-3 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem; height: 100%;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">3. DNS (Domain Name System)</h5>
+                            <p class="card-text">
+                                DNS is like the <strong>phonebook</strong> of the Internet.<br><br>
+                                It translates human-readable domain names (like <strong>www.google.com</strong>) into
+                                machine-readable IP addresses (like <strong>142.250.190.46</strong>).<br><br>
+                                Without DNS, we would have to remember long numeric IP addresses to visit websites.
+                            </p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Service of internet -->
+    
+    <div class="container px-4 py-5">
+        <div class="row row-cols-1 row-cols-md-2 align-items-md-center g-5 py-5">
+            <div class="col d-flex flex-column align-items-start gap-2">
+                <h2 class="fw-bold text-body-emphasis">Main Services on the Internet</h2>
+                <p class="text-body-secondary">The Internet provides essential services like the World Wide Web for browsing, Email for communication, Social Media for connecting, Streaming for entertainment, Cloud Storage for saving files, E-commerce for online shopping, Search Engines for finding information, VoIP for video calls, DNS for translating website names, VPN for privacy, Instant Messaging for chatting, E-learning for education, and Navigation for directions. These services make our daily lives easier and more convenient.</p> 
+                <a href="#" class="btn btn-primary btn-lg">Primary button</a>
+            </div>
+            <div class="col">
+                <div class="row row-cols-1 row-cols-sm-2 g-4">
+                    <div class="col d-flex flex-column gap-2">
+                        <div
+                            class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3">
+                            <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                                <use xlink:href="#collection"></use>
+                            </svg> </div>
+                        <h4 class="fw-semibold mb-0 text-body-emphasis">World Wide Web (WWW)</h4>
+                        <p class="text-body-secondary">Access to websites and web applications via browsers</p>
+                    </div>
+                    <div class="col d-flex flex-column gap-2">
+                        <div
+                            class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3">
+                            <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                                <use xlink:href="#gear-fill"></use>
+                            </svg> </div>
+                        <h4 class="fw-semibold mb-0 text-body-emphasis">Email (SMTP, POP, IMAP)</h4>
+                        <p class="text-body-secondary">Sending and receiving electronic messages.</p>
+                    </div>
+                    <div class="col d-flex flex-column gap-2">
+                        <div
+                            class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3">
+                            <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                                <use xlink:href="#speedometer"></use>
+                            </svg> </div>
+                        <h4 class="fw-semibold mb-0 text-body-emphasis">VoIP (Voice over IP)</h4>
+                        <p class="text-body-secondary">Making voice and video calls over the Internet (e.g., Skype, Zoom).</p>
+                    </div>
+                    <div class="col d-flex flex-column gap-2">
+                        <div
+                            class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3">
+                            <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                                <use xlink:href="#table"></use>
+                            </svg> </div>
+                        <h4 class="fw-semibold mb-0 text-body-emphasis">Streaming Services</h4>
+                        <p class="text-body-secondary">Watching videos and listening to music online (e.g., YouTube, Spotify).</p>
+                    </div>
+                    <div class="col d-flex flex-column gap-2">
+                        <div
+                            class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3">
+                            <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                                <use xlink:href="#table"></use>
+                            </svg> </div>
+                        <h4 class="fw-semibold mb-0 text-body-emphasis">Cloud Computing</h4>
+                        <p class="text-body-secondary">Storing data and using software over the Internet (e.g., Google Drive, AWS).</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
